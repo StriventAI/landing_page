@@ -22,7 +22,7 @@ const StriventProductPage: React.FC = () => {
         alignItems: 'center',
         background: 'radial-gradient(circle at 70% 20%, rgba(255, 122, 0, 0.08) 0%, transparent 50%)'
       }}>
-        <div className="container" style={{ 
+        <div className="container hero-grid" style={{ 
           display: 'grid', 
           gridTemplateColumns: '1.2fr 0.8fr', 
           gap: '80px', 
@@ -119,7 +119,7 @@ const StriventProductPage: React.FC = () => {
           </div>
 
           <div style={{ position: 'relative' }}>
-            <div style={{ 
+            <div className="hero-dashboard-widget" style={{ 
               background: 'linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0) 100%)',
               border: '1px solid rgba(255,255,255,0.1)',
               borderRadius: '40px',
@@ -181,7 +181,7 @@ const StriventProductPage: React.FC = () => {
 
       {/* --- FEATURES GRID --- */}
       <section className="scroll-section" style={{ padding: '60px 0', minHeight: 'auto' }}>
-        <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '32px' }}>
+        <div className="container" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '32px' }}>
           <FeatureCard 
             icon={<ShieldAlert size={32} />}
             title="Injury Prevention"
@@ -202,7 +202,7 @@ const StriventProductPage: React.FC = () => {
 
       {/* --- COACHING INTELLIGENCE SECTION --- */}
       <section className="scroll-section" style={{ padding: '80px 0', background: 'rgba(255,255,255,0.01)', minHeight: 'auto' }}>
-        <div className="container" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'center' }}>
+        <div className="container coaching-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'center' }}>
           <div style={{ position: 'relative' }}>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
               {[
@@ -264,7 +264,7 @@ const StriventProductPage: React.FC = () => {
       {/* --- MOTION CAPTURE ENGINE SECTION --- */}
       <section className="scroll-section" style={{ padding: '80px 0', background: 'linear-gradient(to bottom, transparent, rgba(255,122,0,0.02))', minHeight: 'auto' }}>
         <div className="container">
-          <div style={{ 
+          <div className="motion-grid" style={{ 
             background: '#0B0E13', 
             borderRadius: '48px', 
             overflow: 'hidden', 
@@ -336,7 +336,7 @@ const StriventProductPage: React.FC = () => {
             <h2 style={{ fontFamily: "'Sora', sans-serif", fontSize: '0.8rem', fontWeight: 800, color: '#FF7A00', textTransform: 'uppercase', letterSpacing: '0.3em', marginBottom: '16px' }}>NVIDIA Intelligence Layer</h2>
             <p style={{ color: '#7A8694', maxWidth: '600px', margin: '0 auto', fontSize: '0.95rem' }}>Hardware-accelerated processing for institutional-grade sports intelligence.</p>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px' }}>
+          <div className="tech-nodes-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '20px' }}>
             <TechNode icon={<Cpu size={24}/>} title="TensorRT" desc="Inference Opt" />
             <TechNode icon={<Database size={24}/>} title="DeepStream" desc="Video Intelligence" />
             <TechNode icon={<Layers size={24}/>} title="CUDA" desc="Parallel Compute" />
@@ -356,6 +356,95 @@ const StriventProductPage: React.FC = () => {
         @keyframes pulse-glow {
           0%, 100% { opacity: 0.5; transform: scale(1); }
           50% { opacity: 1; transform: scale(1.2); }
+        }
+
+        @media (max-width: 1024px) {
+          .hero-grid, .coaching-grid, .motion-grid {
+            grid-template-columns: 1fr !important;
+            gap: 40px !important;
+          }
+          
+          .motion-grid div[style*="padding: 64px"] {
+            padding: 40px !important;
+          }
+
+          .hero-grid h1 {
+            font-size: 3.5rem !important;
+          }
+
+          .hero-dashboard-widget {
+            padding: 30px !important;
+            border-radius: 24px !important;
+          }
+        }
+
+        @media (max-width: 768px) {
+          .hero-grid {
+            text-align: center;
+          }
+          
+          .hero-grid p {
+            margin-left: auto !important;
+            margin-right: auto !important;
+          }
+
+          .hero-grid div[style*="display: flex"] {
+            justify-content: center;
+          }
+
+          .coaching-grid {
+            display: flex !important;
+            flex-direction: column-reverse;
+          }
+
+          .hero-grid h1 {
+            font-size: 2.8rem !important;
+          }
+
+          .tech-nodes-grid {
+            grid-template-columns: 1fr 1fr !important;
+          }
+        }
+
+        @media (max-width: 480px) {
+          .hero-grid h1 {
+            font-size: 2.2rem !important;
+          }
+          
+          .motion-grid div[style*="padding: 40px"] {
+            padding: 24px !important;
+          }
+
+          .hero-grid div[style*="gap: 20px"] {
+            flex-direction: column !important;
+            width: 100%;
+          }
+
+          .hero-grid button {
+            width: 100%;
+            justify-content: center;
+          }
+
+          .hero-dashboard-widget {
+            padding: 20px !important;
+            border-radius: 20px !important;
+          }
+
+          .hero-dashboard-widget div[style*="font-size: 2.5rem"] {
+            font-size: 2rem !important;
+          }
+
+          .tech-nodes-grid {
+            grid-template-columns: 1fr !important;
+          }
+
+          .coaching-grid h2 {
+            font-size: 2.2rem !important;
+          }
+
+          .motion-grid h2 {
+            font-size: 2.2rem !important;
+          }
         }
       `}</style>
       <DemoModal isOpen={isDemoModalOpen} onClose={() => setIsDemoModalOpen(false)} />

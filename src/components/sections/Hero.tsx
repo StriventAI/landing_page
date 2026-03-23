@@ -236,8 +236,8 @@ export default function Hero() {
 
           <div className="hero-btns" style={{ display: 'flex', gap: '16px', flexWrap: 'wrap', marginBottom: '48px', justifyContent: 'inherit' }}>
             <Button variant="primary" size="lg" href="#strivex">
-              Launch the Platform
- <ArrowRight size={18} />
+              Strivex
+              <ArrowRight size={18} />
             </Button>
             <Button variant="outline" size="lg" onClick={() => setIsDemoModalOpen(true)}>
               <Play size={16} fill="currentColor" /> 
@@ -292,7 +292,7 @@ export default function Hero() {
         }
 
         /* Tablet: stack content, show visual scaled */
-        @media (max-width: 1023px) {
+        @media (max-width: 1024px) {
           .hero-container {
             grid-template-columns: 1fr !important;
             text-align: center;

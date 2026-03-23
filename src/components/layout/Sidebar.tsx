@@ -47,7 +47,7 @@ const Sidebar: React.FC<SidebarProps> = ({ page, setPage }) => {
   const [isMobile, setIsMobile] = useState<boolean>(false);
 
   useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth <= 1366);
+    const check = () => setIsMobile(window.innerWidth <= 1024);
     check();
     window.addEventListener('resize', check);
     return () => window.removeEventListener('resize', check);
@@ -194,20 +194,11 @@ const Sidebar: React.FC<SidebarProps> = ({ page, setPage }) => {
               src="/striventailogo.svg" 
               alt="StriventAI Logo" 
               style={{ 
-                height: '32px', 
+                height: '48px', 
                 width: 'auto',
                 filter: 'drop-shadow(0 0 10px rgba(255, 122, 0, 0.5))'
               }} 
             />
-            <div style={{
-              fontFamily: "'Sora', sans-serif",
-              fontWeight: 800,
-              fontSize: '1.1rem',
-              color: '#fff',
-              letterSpacing: '0.02em',
-            }}>
-              STRIVENT<span style={{ color: '#FF7A00' }}>AI</span>
-            </div>
           </div>
 
           {/* Hamburger */}
@@ -372,7 +363,7 @@ const Sidebar: React.FC<SidebarProps> = ({ page, setPage }) => {
         <img 
           src="/striventailogo.svg" 
           alt="StriventAI Logo" 
-          style={{ width: '38px', height: 'auto', filter: 'drop-shadow(0 0 15px rgba(255, 122, 0, 0.6))' }} 
+          style={{ width: '64px', height: 'auto', filter: 'drop-shadow(0 0 15px rgba(255, 122, 0, 0.6))' }} 
         />
       </button>
 
@@ -398,7 +389,7 @@ const Sidebar: React.FC<SidebarProps> = ({ page, setPage }) => {
             }}
             style={{
               position: 'relative',
-              width: '56px',
+              width: '64px',
               height: '46px',
               display: 'flex',
               alignItems: 'center',

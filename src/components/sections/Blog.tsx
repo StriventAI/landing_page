@@ -81,7 +81,7 @@ const Blog: React.FC = () => {
   const [isMobile, setIsMobile] = useState<boolean>(false);
 
   useEffect(() => {
-    const check = () => setIsMobile(window.innerWidth <= 1366);
+    const check = () => setIsMobile(window.innerWidth <= 1024);
     check();
     window.addEventListener('resize', check);
     return () => window.removeEventListener('resize', check);

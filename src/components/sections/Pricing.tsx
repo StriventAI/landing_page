@@ -18,7 +18,7 @@ const PLANS = [
       'Recovery tracking',
       'Email support',
     ],
-    cta: 'Start Free Trial',
+    cta: 'Get Started',
     popular: false,
     monthlyLink: 'https://buy.stripe.com/test_7sY14o7Mc8uYcB6fwXc7u00',
     yearlyLink: 'https://buy.stripe.com/test_dRm28sc2sbHa8kQfwXc7u01',

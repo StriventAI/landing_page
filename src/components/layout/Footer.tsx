@@ -331,7 +331,7 @@ export default function Footer({ page, setPage }: FooterProps) {
           display: 'grid',
           gridTemplateColumns: 'repeat(4, 1fr)',
           gap: 24,
-          marginBottom: 100,
+          marginBottom: 50,
         }} className="footer-links-grid">
           
           {/* Box 1: Logo & Description */}
@@ -347,9 +347,9 @@ export default function Footer({ page, setPage }: FooterProps) {
               src="/striventailogo.svg" 
               alt="StriventAI" 
               style={{ 
-                height: '32px', 
+                height: '64px', 
                 marginBottom: '24px',
-                filter: 'drop-shadow(0 0 8px rgba(255, 122, 0, 0.3))' 
+                filter: 'drop-shadow(0 0 15px rgba(255, 122, 0, 0.45))' 
               }} 
             />
             <p style={{ 
@@ -442,7 +442,7 @@ export default function Footer({ page, setPage }: FooterProps) {
           justifyContent: 'center',
           flexWrap: 'wrap',
           gap: '24px',
-          marginBottom: '60px',
+          marginBottom: '40px',
         }} className="footer-socials">
           {[
             { icon: Facebook, label: 'Facebook', url: 'https://www.facebook.com/striventai/' },
@@ -479,7 +479,7 @@ export default function Footer({ page, setPage }: FooterProps) {
               label: 'Pinterest',
               url: 'https://www.pinterest.com/Striventai/'
             },
-            { icon: Linkedin, label: 'Linked in', url: '#' },
+            { icon: Linkedin, label: 'Linked in', url: 'https://www.linkedin.com/company/strivent-ai-labs/' },
           ].map((social, i) => {
             const Icon = social.icon;
             return (
@@ -509,12 +509,12 @@ export default function Footer({ page, setPage }: FooterProps) {
         {/* COPYRIGHT SECTION */}
         <div style={{
           borderTop: '1px solid rgba(255, 255, 255, 0.05)',
-          paddingTop: '40px',
+          paddingTop: '24px',
           display: 'flex',
           justifyContent: 'center',
           alignItems: 'center',
           flexDirection: 'column',
-          gap: '12px',
+          gap: '8px',
           position: 'relative',
           zIndex: 10,
         }}>
@@ -522,10 +522,10 @@ export default function Footer({ page, setPage }: FooterProps) {
             src="/striventailogo.svg" 
             alt="StriventAI Logo" 
             style={{ 
-              height: '36px', 
+              height: '52px', 
               width: 'auto', 
               marginBottom: '8px',
-              filter: 'drop-shadow(0 0 8px rgba(255, 122, 0, 0.4))'
+              filter: 'drop-shadow(0 0 12px rgba(255, 122, 0, 0.45))'
             }} 
           />
           <p style={{

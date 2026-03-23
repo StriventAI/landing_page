@@ -447,37 +447,23 @@ export default function Features() {
         }
         @media (max-width: 1100px) {
           .feat-grid {
-             transform: scale(0.9);
+             transform: scale(0.95);
           }
         }
         @media (max-width: 1024px) {
-          .feat-grid {
-            grid-template-columns: 1fr 1fr !important;
-            transform: none !important;
-            gap: 40px !important;
-          }
-          .feat-grid > div:nth-child(2) {
-            grid-column: 1 / -1;
-            order: -1;
-            margin-bottom: 30px;
-          }
-          .hex-wrapper {
-            transform: none !important;
-          }
-          .hex-col {
-            align-items: center !important;
-          }
-        }
-        @media (max-width: 768px) {
-          .feat-grid {
-            display: grid !important;
-            grid-template-columns: repeat(2, 1fr) !important;
-            gap: 12px !important;
-            padding: 0 12px !important;
-            overflow: hidden !important;
-          }
           .orbital-center {
             display: none !important;
+          }
+          .feat-grid {
+            display: grid !important;
+            grid-template-columns: repeat(3, 1fr) !important;
+            transform: none !important;
+            gap: 20px !important;
+            padding: 0 20px !important;
+            max-width: 100% !important;
+          }
+          .hex-col {
+            display: contents !important;
           }
           .hex-wrapper {
             transform: none !important;
@@ -485,10 +471,18 @@ export default function Features() {
             display: flex !important;
             justify-content: center !important;
           }
-          .hex-col {
-            display: contents !important;
+          .hex-wrapper > div {
+            width: 100% !important;
+            max-width: 220px !important;
+            height: 220px !important;
           }
-          /* Cards fill the column width — approx half the screen */
+        }
+        @media (max-width: 768px) {
+          .feat-grid {
+            grid-template-columns: repeat(2, 1fr) !important;
+            gap: 15px !important;
+            padding: 0 15px !important;
+          }
           .hex-wrapper > div {
             width: 100% !important;
             max-width: 100% !important;
@@ -499,11 +493,8 @@ export default function Features() {
         }
         @media (max-width: 480px) {
           .feat-grid {
-            gap: 10px !important;
+            gap: 12px !important;
             padding: 0 10px !important;
-          }
-          .hex-col {
-            gap: 10px !important;
           }
           .hex-wrapper > div {
             height: calc(50vw - 25px) !important;

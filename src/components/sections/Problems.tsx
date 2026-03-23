@@ -32,7 +32,7 @@ export default function Problems() {
       <div className="container" style={{ position: 'relative', zIndex: 1, padding: '80px 24px' }}>
         <SectionHeading
           label="The Challenge"
-          title={<>The Challenges<span style={{ background: 'linear-gradient(90deg, #FF7A00, #FFB800)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>in Modern Athletic Training</span></>}
+          title={<>The Challenges <span style={{ background: 'linear-gradient(90deg, #FF7A00, #FFB800)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>in Modern Athletic Training</span></>}
           subtitle="Despite the rise of wearable devices and performance tracking tools, athletes and coaches still struggle to convert raw data into meaningful training decisions and long-term performance improvements.
 "
         />

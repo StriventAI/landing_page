@@ -183,14 +183,14 @@ button {
 }
 
 /* Enhance desktop spacing for the sidebar */
-@media (min-width: 1024px) {
+@media (min-width: 1025px) {
   .scroll-section {
     padding-left: calc(var(--sidebar-width, 0px));
   }
 }
 
 /* Mobile & Small Device Responsive Overrides */
-@media (max-width: 1023px) {
+@media (max-width: 1024px) {
   html {
     scroll-snap-type: none !important;
   }
